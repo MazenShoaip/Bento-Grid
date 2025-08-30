@@ -1,0 +1,181 @@
+* {
+	box-sizing: border-box;
+}
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+body {
+	background-color: #f5f5f5;
+	font-family: "DM Sans", sans-serif;
+}
+.container {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(25%, 1fr));
+	grid-template-rows: repeat(4, minmax(0, auto));
+	gap: 64px;
+	width: min(85%, 1400px);
+	padding: 64px;
+	margin: auto;
+	justify-content: center;
+}
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	justify-content: center;
+	align-items: center;
+	font-size: 40px;
+	font-weight: 600;
+	border-radius: 20px;
+	padding: 30px;
+	/* flex-wrap: wrap; */
+}
+.card img {
+	max-width: 100%;
+	object-fit: contain;
+}
+.one {
+	background-color: hsl(31, 66%, 93%);
+	grid-row: 1 / span 2;
+	grid-column: 1;
+}
+.one span {
+	color: hsl(256, 67%, 59%);
+	font-style: italic;
+}
+.two {
+	background-color: hsl(39, 100%, 71%);
+	grid-row: 3 / span 2;
+	grid-column: 1;
+	align-content: space-evenly;
+}
+
+.three {
+	background-color: hsl(256, 67%, 59%);
+	grid-row: 1 / span 2;
+	grid-column: 2 / span 2;
+	color: hsl(0, 0%, 100%);
+	font-size: 60px;
+	text-align: center;
+}
+.three p {
+	margin: 0;
+}
+.three p span:first-of-type {
+	color: hsl(39, 100%, 71%);
+}
+.three p span:last-of-type {
+	font-style: italic;
+}
+.three p:last-of-type {
+	font-size: 18px;
+}
+.three img {
+	width: 50%;
+}
+.four {
+	background-color: hsl(0, 0%, 100%);
+	line-height: 0.8;
+	grid-row: 3;
+	grid-column: 2;
+}
+.five {
+	background-color: hsl(0, 0%, 100%);
+	grid-row: 4;
+	grid-column: 2;
+	font-size: 18px;
+}
+
+.five span {
+	font-size: 60px;
+	align-self: flex-start;
+}
+.six {
+	background-color: hsl(39, 100%, 71%);
+	grid-row: 3;
+	grid-column: 3;
+	font-size: 30px;
+}
+.seven {
+	background-color: hsl(254, 88%, 90%);
+	grid-row: 1 / span 3;
+	grid-column: 4;
+}
+.seven p:last-of-type {
+	font-size: 18px;
+}
+.eight {
+	display: flex;
+	flex-direction: row-reverse;
+	background-color: hsl(256, 67%, 59%);
+	grid-row: 4;
+	grid-column: 3 / span 2;
+	color: white;
+}
+.eight img {
+	max-width: 50%;
+}
+@media (max-width: 768px) {
+	.container {
+		grid-template-columns: 100%;
+		grid-template-rows: repeat(8, auto);
+		padding: 10px;
+		gap: 32px;
+		width: fit-content;
+	}
+	.card {
+		max-width: 80%;
+		margin: auto;
+	}
+	.one {
+		grid-column: 1;
+		grid-row: 7;
+	}
+	.two {
+		grid-column: 1;
+		grid-row: 8;
+	}
+	.three {
+		grid-column: 1;
+		grid-row: 1;
+	}
+	.four {
+		grid-column: 1;
+		grid-row: 2;
+	}
+	.five {
+		grid-column: 1;
+		grid-row: 6;
+	}
+	.six {
+		grid-column: 1;
+		grid-row: 3;
+	}
+	.seven {
+		grid-column: 1;
+		grid-row: 4;
+	}
+	.eight {
+		grid-column: 1;
+		grid-row: 5;
+		flex-direction: column-reverse;
+		text-align: center;
+	}
+	.eight img {
+		max-width: 100%;
+	}
+}
+@media (min-width: 769px) and (max-width: 1132px) {
+	.card
+	{
+		font-size: 30px;
+	}
+.five span 
+	{
+		font-size: 40px;
+	}
+
+	
+}
